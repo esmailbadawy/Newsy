@@ -17,10 +17,10 @@ a {
     text-decoration: none;
 }
 
-.weather {
+/*.weather {
     width: 150px;
     height: 100px;
-}
+}*/
 
 .flag {
     width: 45px;
@@ -50,4 +50,9 @@ main img {
 
 figcaption {
     font-size: x-small;
+}
+
+.auth_img {
+    width: 75px;
+    height: 50px;
 }
