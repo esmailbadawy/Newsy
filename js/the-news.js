@@ -1,4 +1,15 @@
-function getnews(news) {
+async function getnews(news) {
+
+  let apiKey = `753afee847910960ef8f86583ff0af06`;
+  let apiUrl = `https://gnews.io/api/v4/search?q=${news}&lang=en&apikey=${apiKey}&max=3`;
+
+  let response = await fetch(apiUrl);
+  let data = await response.json();
+  let articles = data.articles
+
+  console.log(apiUrl);
+
+  /*
   let articles = [
     {
       id: 1,
@@ -28,8 +39,10 @@ function getnews(news) {
       auth_logo: "https://www.pngall.com/wp-content/uploads/15/Fox-News-Logo-PNG-Clipart-thumb.webp",
     }
   ];
+   */
 
   articles.forEach(a => {
+
     let secSport = document.createElement("section");
     secSport.classList.add('col-lg-3');
     secSport.classList.add('col-md-6');
@@ -43,17 +56,18 @@ function getnews(news) {
     let article = `
           <a href="sport-contact.html">
               <img src="${a.image}" alt="" class="rounded">
-              <h3 class="h3 mt-2 mb-2 ms-2 me">${a.name}</h3>
+              <h3 class="h3 mt-2 mb-2 ms-2 me">${a.title}</h3>
           </a>
-          <p class="my-2">${a.desc}</p>
+          <p class="my-2">${a.description}</p>
               <hr>
           <div class="row">
-              <p class="col-6">${a.date}</p>
-              <img src="${a.auth_logo}" alt="" class="auth_img">
-              <p class="col-2">${a.auth}</p>
+              <p class="col-6">${a.publishedAt}</p>
+              <img src="https://static.foxnews.com/static/orion/styles/img/fox-news/s/pages/go-watch/fox-news-logo.svg" alt="" class="auth_img">
+              <p class="col-2">${a.source.name}</p>
       `;
 
     secSport.innerHTML = article;
     document.getElementById(news).appendChild(secSport);
-  })
+
+    })
 };
