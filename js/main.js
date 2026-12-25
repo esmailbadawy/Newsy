@@ -1,9 +1,7 @@
-// getnews('sports');
-// getnews('entertaiment');
+getnews('sports');
+getnews('entertaiment');
 
-getCurrency("USD")
-getCurrency("SAR")
-getCurrency("EUR")
+getCurrency("currency")
 
 getDeg('weather')
 getMatches('live-matches')
