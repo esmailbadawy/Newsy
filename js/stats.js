@@ -1,0 +1,6 @@
+getCurrency("currency")
+getDeg('weather')
+getMatches('live-matches')
+getGaols('scores')
+getYellowCard('yCard')
+getRedCard('rCard')

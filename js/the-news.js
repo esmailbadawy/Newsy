@@ -1,4 +1,5 @@
 async function getnews(news) {
+<<<<<<< HEAD
 
   let apiKey = `753afee847910960ef8f86583ff0af06`;
   let apiUrl = `https://gnews.io/api/v4/search?q=${news}&lang=en&apikey=${apiKey}&max=3`;
@@ -10,6 +11,8 @@ async function getnews(news) {
   console.log(apiUrl);
 
   /*
+=======
+>>>>>>> 33eab19 (js assignment)
   let articles = [
     {
       id: 1,

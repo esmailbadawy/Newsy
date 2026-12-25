@@ -64,7 +64,7 @@
                 <div class="row">
                     <h2 class="text-center my-5 bg-dark-subtle p-2"><i class="fa-solid fa-chart-column"></i> Standing</h2>
                 </div>
-                <table class="table table-bordered table-hover table-success">
+                <table id="tstanding" class="table table-bordered table-hover table-success">
                     <thead>
                         <tr class="table-dark text-center">
                             <th>#</th>
@@ -79,126 +79,13 @@
                             <th>Points</th>
                         </tr>
                     </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>Egypt</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>Sudan</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>Saudi</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>Palestine</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>Eman</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                        <tr>
-                            <td>6</td>
-                            <td>Syria</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                        <tr>
-                            <td>7</td>
-                            <td>Morroco</td>
-                            <td>5</td>
-                            <td>4</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>9</td>
-                            <td>2</td>
-                            <td>4</td>
-                            <td>13</td>
-                        </tr>
-                    </tbody>
                 </table>
             </main>
             <aside class="col-2 text-center bg-body-secondary pt-5 pe-3">
                 <div id="weather" class="rounded pb-2 bg-light">
-                    <img src="images/weather.png" class="weather" title="Cloudy" alt="Cloudy">
-                    <h3>16&deg C</h3>
-                    <h3>Cairo</h3>
                 </div>
-                <div id="currency" class="mt-4 pt-3 rounded bg-light">
-                    <section class="row">
-                        <p class="col-6">USD</p>
-                        <p class="col-6">53.87</p>
-                    </section>
-                    <section class="row">
-                        <p class="col-6">SAR</p>
-                        <p class="col-6">14.36</p>
-                    </section>
-                    <section class="row">
-                        <p class="col-6">EUR</p>
-                        <p class="col-6">56.42</p>
-                    </section>
-                    <section class="row">
-                        <p class="col-6">Gold</p>
-                        <p class="col-6">6,695</p>
-                    </section>
-                </div>
-                <div id="live-matchs" class="mt-4 p-3 rounded bg-light">
-                    <section class="row">
-                        <p class="col-3">Egypt</p>
-                        <img class="col-2 flag" src="images/egypt-flag.jpg" alt="Red Team">
-                        <p class="col-2">3:2</p>
-                        <img class="col-2 flag" src="images/Saudi-Arabia-flag.jpg" alt="Blue Team">
-                        <p class="col-3" col-4>Saudi</p>
-                    </section>
+                <div id="currency" class="mt-4 pt-3 rounded bg-light"></div>
+                <div id="live-matches" class="mt-4 p-3 rounded bg-light">
                 </div>
             </aside>
             <footer class="py-3 text-center bg-dark-subtle">
@@ -208,8 +95,8 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
         <script src="js/main-currency.js"></script>
         <script src="js/weather.js"></script>
-        <script src="js/the-news.js"></script>
         <script src="js/main-matches.js"></script>
-        <script src="js/main.js"></script>
+        <script src="js/standingPage.js"></script>
+        <script src="js/standing.js"></script>
     </body>
 </html>
